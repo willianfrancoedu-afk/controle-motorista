@@ -2,9 +2,13 @@
 
 Aplicativo mobile desenvolvido para ajudar motoristas de aplicativo a controlar seus ganhos, despesas, quilometragem e resultados financeiros.
 
-O objetivo é oferecer uma visão mais clara da rentabilidade do trabalho, permitindo acompanhar receitas, custos e metas em um só lugar.
+O objetivo é oferecer uma visão clara da rentabilidade do trabalho, permitindo acompanhar receitas, custos, lucro e metas em um só lugar.
 
-## 📱 Funcionalidades
+## 📱 Demonstração do aplicativo
+
+![Demonstração do ControleMotorista](screenshots/demo.gif)
+
+## 🚀 Funcionalidades
 
 - Registro diário de quilometragem e ganhos.
 - Controle de receitas por aplicativo: Uber, 99 e InDrive.
@@ -16,26 +20,7 @@ O objetivo é oferecer uma visão mais clara da rentabilidade do trabalho, permi
 - Acompanhamento de lucro e resultados.
 - Configuração e acompanhamento de metas semanais.
 
-## 🛠️ Tecnologias utilizadas
-
-- React Native
-- Expo
-- TypeScript
-- Expo Router
-- AsyncStorage
-
-## 🎯 Objetivo do projeto
-
-Este projeto foi desenvolvido como parte da minha jornada de aprendizado em desenvolvimento de software.
-
-A proposta foi criar uma aplicação para resolver um problema real: a dificuldade de acompanhar os ganhos e custos de quem trabalha com transporte por aplicativo.
-
-
 ## 🖼️ Capturas de tela
-
-## 🎬 Demonstração do aplicativo
-
-![Demonstração do ControleMotorista](screenshots/demo.gif)
 
 ### Início
 <img src="screenshots/inicio.png" alt="Tela inicial" width="350">
@@ -52,6 +37,13 @@ A proposta foi criar uma aplicação para resolver um problema real: a dificulda
 ### Relatórios
 <img src="screenshots/relatorios.png" alt="Tela de relatórios" width="350">
 
+## 🛠️ Tecnologias utilizadas
+
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- AsyncStorage
 
 ## ⚙️ Como executar o projeto
 
@@ -59,26 +51,41 @@ A proposta foi criar uma aplicação para resolver um problema real: a dificulda
 
 - Node.js instalado.
 - Expo Go instalado no celular.
-- Git (opcional, para clonar o repositório).
+- Git instalado.
 
 ### Instalação
 
 Clone o repositório:
 
-# Clone o repositório
+```bash
 git clone https://github.com/willianfrancoedu-afk/controle-motorista.git
+```
 
-# Entre na pasta do projeto
+Entre na pasta do projeto:
+
+```bash
 cd controle-motorista
+```
 
-# Instale as dependências
+Instale as dependências:
+
+```bash
 npm install
+```
 
-# Inicie o Expo
+Inicie o Expo:
+
+```bash
 npx expo start
 ```
 
 Escaneie o QR Code com o Expo Go para abrir o aplicativo.
+
+## 🎯 Objetivo do projeto
+
+Este projeto foi desenvolvido como parte da minha jornada de aprendizado em desenvolvimento de software.
+
+A proposta foi criar uma aplicação para resolver um problema real: a dificuldade de acompanhar os ganhos e custos de quem trabalha com transporte por aplicativo.
 
 ## 📚 Aprendizados
 
@@ -102,10 +109,14 @@ Durante o desenvolvimento, trabalhei com:
 
 ## 👨‍💻 Desenvolvedor
 
-Projeto desenvolvido por Willian Franco.
+**Willian Franco**
 
 GitHub: [willianfrancoedu-afk](https://github.com/willianfrancoedu-afk)
+
+Repositório: [ControleMotorista](https://github.com/willianfrancoedu-afk/controle-motorista)
 
 ---
 
 **Status:** Versão inicial publicada — em desenvolvimento contínuo.
+
+Projeto desenvolvido para fins de aprendizado e construção de portfólio.
