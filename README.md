@@ -61,25 +61,16 @@ A proposta foi criar uma aplicação para resolver um problema real: a dificulda
 
 Clone o repositório:
 
-```bash
-git clone URL_DO_REPOSITORIO
-```
+# Clone o repositório
+git clone https://github.com/willianfrancoedu-afk/controle-motorista.git
 
-Entre na pasta:
+# Entre na pasta do projeto
+cd controle-motorista
 
-```bash
-cd ControleMotorista
-```
-
-Instale as dependências:
-
-```bash
+# Instale as dependências
 npm install
-```
 
-Inicie o Expo:
-
-```bash
+# Inicie o Expo
 npx expo start
 ```
 
