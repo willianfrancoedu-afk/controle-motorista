@@ -33,6 +33,10 @@ A proposta foi criar uma aplicação para resolver um problema real: a dificulda
 
 ## 🖼️ Capturas de tela
 
+## 🎬 Demonstração do aplicativo
+
+![Demonstração do ControleMotorista](screenshots/demo.gif)
+
 ### Início
 <img src="screenshots/inicio.png" alt="Tela inicial" width="350">
 
@@ -100,8 +104,8 @@ Durante o desenvolvimento, trabalhei com:
 
 Projeto desenvolvido por Willian Franco.
 
-GitHub: [Adicione aqui seu perfil do GitHub](https://github.com/)
+GitHub: [willianfrancoedu-afk](https://github.com/willianfrancoedu-afk)
 
 ---
 
-**Status:** Em desenvolvimento — preparação da versão 1.0 para portfólio.
+**Status:** Versão inicial publicada — em desenvolvimento contínuo.
