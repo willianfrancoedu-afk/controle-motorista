@@ -34,19 +34,19 @@ A proposta foi criar uma aplicação para resolver um problema real: a dificulda
 ## 🖼️ Capturas de tela
 
 ### Início
-![Tela inicial](screenshots/inicio.png)
+<img src="screenshots/inicio.png" alt="Tela inicial" width="350">
 
 ### Registro
-![Tela de registro](screenshots/registro.png)
+<img src="screenshots/registro.png" alt="Tela de registro" width="350">
 
 ### Despesas
-![Tela de despesas](screenshots/despesas.png)
+<img src="screenshots/despesas.png" alt="Tela de despesas" width="350">
 
 ### Histórico
-![Tela de histórico](screenshots/historico.png)
+<img src="screenshots/historico.png" alt="Tela de histórico" width="350">
 
 ### Relatórios
-![Tela de relatórios](screenshots/relatorios.png)
+<img src="screenshots/relatorios.png" alt="Tela de relatórios" width="350">
 
 
 ## ⚙️ Como executar o projeto
