@@ -113,6 +113,8 @@ Durante o desenvolvimento, trabalhei com:
 
 GitHub: [willianfrancoedu-afk](https://github.com/willianfrancoedu-afk)
 
+LinkedIn: [Willian Franco](https://www.linkedin.com/in/willianfranco-dev/)
+
 Repositório: [ControleMotorista](https://github.com/willianfrancoedu-afk/controle-motorista)
 
 ---
